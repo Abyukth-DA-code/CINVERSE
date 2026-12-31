@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "lastReviewed": "2026-12-28",
+  "sources": {
+    "mca-portal": {
+      "id": "mca-portal",
+      "name": "Ministry of Corporate Affairs (MCA), Government of India",
+      "url": "https://www.mca.gov.in",
+      "authorityLevel": "primary",
+      "verificationNote": "Official issuing authority for 21-character CINs, ROC jurisdictions, and Master Data classifications. Live registry verification is not performed by this client-side engine."
+    },
+    "mospi-nic": {
+      "id": "mospi-nic",
+      "name": "Ministry of Statistics and Programme Implementation (MoSPI)",
+      "url": "https://www.mospi.gov.in",
+      "authorityLevel": "primary",
+      "verificationNote": "Custodian of National Industrial Classification (NIC-2004, NIC-2008, NIC-2025) standards used for positions 2-6 of the CIN."
+    },
+    "ddvat-state-codes": {
+      "id": "ddvat-state-codes",
+      "name": "Department of Value Added Tax (DDVAT) / Government State Code Matrix",
+      "url": "https://ddvat.gov.in",
+      "authorityLevel": "government-secondary",
+      "verificationNote": "Corroborates state/UT alpha codes including CT (Chhattisgarh), OD (Odisha), PY (Puducherry), and TG (Telangana)."
+    },
+    "cspratik-cin-guide": {
+      "id": "cspratik-cin-guide",
+      "name": "CS Pratik — MCA CIN Code List",
+      "url": "https://www.cspratik.com/cin-code-list/",
+      "authorityLevel": "secondary",
+      "verificationNote": "Secondary corporate compliance reference used to corroborate ROC state codes and company classification abbreviations; unverified rare codes are not treated as authoritative."
+    },
+    "taxguru-cin": {
+      "id": "taxguru-cin",
+      "name": "TaxGuru — CIN & Company Classification Reference",
+      "url": "https://taxguru.in",
+      "authorityLevel": "secondary",
+      "verificationNote": "Secondary reference corroborating GOI, SGC, and post-2014 Telangana (TG) transitions."
+    }
+  }
+}

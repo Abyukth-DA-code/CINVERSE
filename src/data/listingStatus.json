@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "segment": "listingStatus",
+  "positions": "1",
+  "codes": {
+    "L": {
+      "code": "L",
+      "label": "Listed",
+      "description": "Company with securities listed on a recognized stock exchange in India.",
+      "status": "verified",
+      "sourceIds": ["mca-portal"]
+    },
+    "U": {
+      "code": "U",
+      "label": "Unlisted",
+      "description": "Company whose securities are not listed on a recognized stock exchange.",
+      "status": "verified",
+      "sourceIds": ["mca-portal"]
+    }
+  }
+}

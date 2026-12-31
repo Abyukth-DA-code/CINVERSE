@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "segment": "industryCode",
+  "positions": "2-6",
+  "datasetLoaded": false,
+  "datasetName": null,
+  "supportedStandards": ["NIC-1998", "NIC-2004", "NIC-2008"],
+  "note": "No official MoSPI NIC subclass dataset is bundled yet. Five-digit industry codes are validated for numeric structure only and reported as unrecognized in the available dataset until an official NIC reference file is integrated.",
+  "sourceIds": ["mospi-nic", "mca-portal"],
+  "codes": {}
+}

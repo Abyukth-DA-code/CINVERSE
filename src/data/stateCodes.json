@@ -1,0 +1,87 @@
+{
+  "version": "1.0.0",
+  "segment": "stateCode",
+  "positions": "7-8",
+  "codes": {
+    "AN": { "code": "AN", "name": "Andaman and Nicobar Islands", "roc": "ROC Andaman & Nicobar", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "AP": { "code": "AP", "name": "Andhra Pradesh", "roc": "ROC Vijayawada (historically ROC Hyderabad pre-2014)", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "AR": { "code": "AR", "name": "Arunachal Pradesh", "roc": "ROC Shillong", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "AS": { "code": "AS", "name": "Assam", "roc": "ROC Guwahati", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "BR": { "code": "BR", "name": "Bihar", "roc": "ROC Patna", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "CH": { "code": "CH", "name": "Chandigarh", "roc": "ROC Chandigarh", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "CT": { "code": "CT", "name": "Chhattisgarh", "roc": "ROC Bilaspur / Chhattisgarh", "status": "current", "sourceIds": ["ddvat-state-codes", "cspratik-cin-guide"] },
+    "DL": { "code": "DL", "name": "Delhi (NCT)", "roc": "ROC Delhi", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "GA": { "code": "GA", "name": "Goa", "roc": "ROC Goa", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "GJ": { "code": "GJ", "name": "Gujarat", "roc": "ROC Ahmedabad", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "HP": { "code": "HP", "name": "Himachal Pradesh", "roc": "ROC Shimla", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "HR": { "code": "HR", "name": "Haryana", "roc": "ROC Delhi / Chandigarh", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "JH": { "code": "JH", "name": "Jharkhand", "roc": "ROC Ranchi", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "JK": { "code": "JK", "name": "Jammu and Kashmir", "roc": "ROC Jammu & Kashmir", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "KA": { "code": "KA", "name": "Karnataka", "roc": "ROC Bengaluru", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "KL": { "code": "KL", "name": "Kerala", "roc": "ROC Ernakulam", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "LD": { "code": "LD", "name": "Lakshadweep", "roc": "ROC Ernakulam", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "MH": { "code": "MH", "name": "Maharashtra", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "ML": { "code": "ML", "name": "Meghalaya", "roc": "ROC Shillong", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "MN": { "code": "MN", "name": "Manipur", "roc": "ROC Shillong", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "MP": { "code": "MP", "name": "Madhya Pradesh", "roc": "ROC Gwalior", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "MZ": { "code": "MZ", "name": "Mizoram", "roc": "ROC Shillong", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "NL": { "code": "NL", "name": "Nagaland", "roc": "ROC Shillong", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "OD": { "code": "OD", "name": "Odisha", "roc": "ROC Cuttack", "status": "current", "sourceIds": ["ddvat-state-codes", "cspratik-cin-guide"] },
+    "PB": { "code": "PB", "name": "Punjab", "roc": "ROC Chandigarh", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "PY": { "code": "PY", "name": "Puducherry", "roc": "ROC Puducherry", "status": "current", "sourceIds": ["ddvat-state-codes", "cspratik-cin-guide"] },
+    "RJ": { "code": "RJ", "name": "Rajasthan", "roc": "ROC Jaipur", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "SK": { "code": "SK", "name": "Sikkim", "roc": "ROC Gangtok", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "TG": { "code": "TG", "name": "Telangana", "roc": "ROC Hyderabad", "status": "current", "sourceIds": ["mca-portal", "taxguru-cin"] },
+    "TN": { "code": "TN", "name": "Tamil Nadu", "roc": "ROC Chennai / Coimbatore", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "TR": { "code": "TR", "name": "Tripura", "roc": "ROC Shillong", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "UP": { "code": "UP", "name": "Uttar Pradesh", "roc": "ROC Kanpur", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+    "WB": { "code": "WB", "name": "West Bengal", "roc": "ROC Kolkata", "status": "current", "sourceIds": ["mca-portal", "cspratik-cin-guide"] },
+
+    "OR": {
+      "code": "OR",
+      "name": "Odisha (formerly Orissa)",
+      "roc": "ROC Cuttack",
+      "status": "historical",
+      "historicalNote": "Legacy MCA state code for Odisha (formerly Orissa). Retained in older CINs; modern incorporations use OD.",
+      "sourceIds": ["cspratik-cin-guide"]
+    },
+    "UT": {
+      "code": "UT",
+      "name": "Uttarakhand",
+      "roc": "ROC Uttarakhand",
+      "status": "historical",
+      "historicalNote": "Legacy MCA/ROC state code for Uttarakhand.",
+      "sourceIds": ["cspratik-cin-guide"]
+    },
+    "UA": {
+      "code": "UA",
+      "name": "Uttarakhand (formerly Uttaranchal)",
+      "roc": "ROC Uttarakhand",
+      "status": "historical",
+      "historicalNote": "Historical code for Uttaranchal prior to the 2007 state renaming to Uttarakhand.",
+      "sourceIds": ["cspratik-cin-guide"]
+    },
+    "DD": {
+      "code": "DD",
+      "name": "Daman and Diu",
+      "roc": "ROC Ahmedabad",
+      "status": "historical",
+      "historicalNote": "Pre-2020 Union Territory code prior to merger with Dadra and Nagar Haveli.",
+      "sourceIds": ["cspratik-cin-guide"]
+    },
+    "DN": {
+      "code": "DN",
+      "name": "Dadra and Nagar Haveli",
+      "roc": "ROC Ahmedabad",
+      "status": "historical",
+      "historicalNote": "Pre-2020 Union Territory code prior to merger with Daman and Diu.",
+      "sourceIds": ["cspratik-cin-guide"]
+    }
+  },
+  "uncertainCodes": {
+    "TS": "Common commercial abbreviation for Telangana; MCA primary code is TG.",
+    "CG": "Common postal abbreviation for Chhattisgarh; MCA/TIN matrices use CT.",
+    "UK": "Common modern abbreviation for Uttarakhand; legacy MCA records use UT or UA.",
+    "LA": "Ladakh Union Territory (formed 2019); ROC CIN code usage requires direct MCA verification."
+  }
+}

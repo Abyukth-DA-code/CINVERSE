@@ -1,0 +1,69 @@
+{
+  "version": "1.0.0",
+  "segment": "companyClassification",
+  "positions": "13-15",
+  "codes": {
+    "PLC": {
+      "code": "PLC",
+      "label": "Public Limited Company",
+      "description": "Company with limited liability permitted to offer shares to the general public.",
+      "status": "verified",
+      "sourceIds": ["mca-portal", "cspratik-cin-guide"]
+    },
+    "PTC": {
+      "code": "PTC",
+      "label": "Private Limited Company",
+      "description": "Closely held company with limited liability and restrictions on share transfer.",
+      "status": "verified",
+      "sourceIds": ["mca-portal", "cspratik-cin-guide"]
+    },
+    "OPC": {
+      "code": "OPC",
+      "label": "One Person Company",
+      "description": "Private company structure with a single member under the Companies Act, 2013.",
+      "status": "verified",
+      "sourceIds": ["mca-portal", "cspratik-cin-guide"]
+    },
+    "GOI": {
+      "code": "GOI",
+      "label": "Government of India Company",
+      "description": "Central Government company where the Government of India holds not less than 51% of paid-up share capital.",
+      "status": "verified",
+      "sourceIds": ["mca-portal", "taxguru-cin"]
+    },
+    "SGC": {
+      "code": "SGC",
+      "label": "State Government Company",
+      "description": "State Government company where one or more State Governments hold not less than 51% of paid-up share capital.",
+      "status": "verified",
+      "sourceIds": ["mca-portal", "taxguru-cin"]
+    },
+    "NPL": {
+      "code": "NPL",
+      "label": "Not-for-Profit License Company",
+      "description": "Licensed non-profit company (Section 8 under Companies Act, 2013 / Section 25 under Companies Act, 1956).",
+      "status": "verified",
+      "sourceIds": ["mca-portal", "cspratik-cin-guide"]
+    },
+    "ULL": {
+      "code": "ULL",
+      "label": "Public Limited Company with Unlimited Liability",
+      "description": "Public company where members' liability is unlimited.",
+      "status": "verified",
+      "sourceIds": ["mca-portal", "cspratik-cin-guide"]
+    },
+    "FTC": {
+      "code": "FTC",
+      "label": "Subsidiary of a Foreign Company",
+      "description": "Company incorporated in India operating as a subsidiary of a foreign body corporate.",
+      "status": "verified",
+      "sourceIds": ["cspratik-cin-guide"]
+    }
+  },
+  "uncertainCodes": {
+    "FLC": "Referenced in secondary blogs as Financial Leasing Company; lacks direct MCA V3 static codebook verification.",
+    "GAP": "Referenced in secondary blogs as General Association (Public); rare/legacy without authoritative MCA codebook confirmation.",
+    "GAT": "Referenced in secondary blogs as General Association (Private); rare/legacy without authoritative MCA codebook confirmation.",
+    "ULT": "Referenced in secondary blogs as Private Company with Unlimited Liability; lacks authoritative MCA codebook confirmation."
+  }
+}
